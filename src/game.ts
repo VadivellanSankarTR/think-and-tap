@@ -2,8 +2,8 @@ import type { Question } from "./api";
 
 export const FEEDBACK_MS = 2000;
 
-const firstLevelSeconds = 12;
-const lastLevelSeconds = 7;
+const firstLevelSeconds = 15;
+const lastLevelSeconds = 8;
 const lastLevel = 10;
 
 function answerSeconds(level: number) {
@@ -16,7 +16,7 @@ function answerSeconds(level: number) {
 export function timerSeconds(question: Question) {
   const text = [question.headline, ...question.options].join(" ");
   const words = text.trim().split(/\s+/).filter(Boolean).length;
-  const readingSeconds = Math.ceil(words / 3);
+  const readingSeconds = Math.ceil(words);
 
   return Math.round((readingSeconds + answerSeconds(question.difficultyLevel)) * 10) / 10;
 }
