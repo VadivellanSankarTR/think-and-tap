@@ -57,7 +57,7 @@ const isLocal = false;
 
 export const API_BASE = isLocal
   ? "http://localhost:3000"
-  : "https://demo-team-2.lift-portal.09566.aws-int.thomsonreuters.com/";
+  : "https://demo-team-2.lift-portal.09566.aws-int.thomsonreuters.com";
 
 export function errorMessage(err: unknown) {
   if (err instanceof TypeError) return `Can't reach the game server at ${API_BASE}. Is it running?`;
