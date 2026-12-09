@@ -18,10 +18,8 @@ const styles = StyleSheet.create({
   scroll: { flexGrow: 1, alignItems: "center" },
   screen: {
     width: "100%",
-    maxWidth: 420,
+    maxWidth: 600,
     flexGrow: 1,
-    borderWidth: 1,
-    borderColor: colors.border,
     paddingHorizontal: 16,
     paddingVertical: 24,
     borderRadius:8

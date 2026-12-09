@@ -93,12 +93,10 @@ const styles = StyleSheet.create({
   frame: {
     flex: 1,
     width: "100%",
-    maxWidth: 420,
+    maxWidth: 600,
     alignSelf: "center",
     paddingHorizontal: 16,
-    borderWidth: 1,
-    borderColor: colors.border,
-    borderRadius: 8,
+  
   },
   header: {
     paddingTop: 20,
