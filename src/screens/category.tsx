@@ -57,7 +57,7 @@ export function CategoryScreen({
                     {category.categoryName} ({category.maxDifficultyLevel} levels)
                   </Text>
                   <Text size="sm" color="textMuted" style={styles.meta}>
-                    Your best: {category.highestScore}
+                     Best score: {category.highestScore}
                   </Text>
                 </Stack>
                 <Space vertical={32} />
