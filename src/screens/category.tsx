@@ -66,13 +66,6 @@ export function CategoryScreen({
           </View>
         )}
       </Stack>
-
-      <Space vertical={24} />
-      <Stack direction="row" justify="center" flex={1}>
-        <Text size="md" color="textMuted">
-          Your best so far: {user.highestScoreOverall ?? 0}
-        </Text>
-      </Stack>
     </Screen>
   );
 }
